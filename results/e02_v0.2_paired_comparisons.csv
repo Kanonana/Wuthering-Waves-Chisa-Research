@@ -1,0 +1,7 @@
+metric,comparison,mean_paired_difference,ci95_low,ci95_high,n_pairs
+value_cv,weighted_power - equal_value_strips,0.003657072512929612,0.0029614569386954386,0.004440325863930933,240
+value_cv,connected_growth - equal_value_strips,0.09262874404579488,0.07844381092489652,0.10737536028958951,240
+value_cv,weighted_power - connected_growth,-0.08897167153286525,-0.1034198633648547,-0.07487927556070352,240
+boundary_edges,weighted_power - equal_value_strips,-15.445833333333333,-18.141666666666668,-12.983229166666668,240
+boundary_edges,connected_growth - equal_value_strips,-3.241666666666667,-5.262604166666667,-1.233125000000003,240
+boundary_edges,weighted_power - connected_growth,-12.204166666666667,-14.396145833333334,-10.0915625,240
