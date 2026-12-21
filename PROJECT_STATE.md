@@ -17,19 +17,27 @@ Independent Chisa research project; default branch: main. Previous GPT-DragonGir
 - docs/research-framework-v1.0.md: principal thesis direction is structural diagnosis + constrained intervention; companion study is equal-value geometric partition; safe-haven modelling is a secondary robust-control analogy; E03 remains exploratory.
 - docs/foundational-bibliography-audit-v1.0.md: checked foundational references include Stuart (2010), Fiedler (1973), Aurenhammer (1991), Griffith (1921), and Ames et al. (2017), with DOI identifiers and scoped relevance.
 
-## Important limitations
-All computational data and parameters are synthetic, dimensionless, and uncalibrated to game lore. E01 v0.2 has edge-cost noise but not yet topology-observation errors, inferential confidence intervals, or full Pareto analysis. Full raw E01/E03 v0.2 outputs remain in the local experiment archive; only summaries are in GitHub. Official archive/quest transcriptions need in-client capture before high-confidence quotation. Bibliographic existence is checked; full-text critical appraisal remains pending.
+## E02 v0.1
+- 40 deterministic irregular star-like polygon domains; 72×72 raster; four portions; three methods; 120 evaluations.
+- Equal-value strips had the lowest value-imbalance CV (0.00123); power-diagram heuristic reduced boundary-grid-edge count but had longer runtime and connectivity issues.
+- Code: experiments/e02_v01.py. Report: docs/e02-v0.1-report.md. Summary: results/e02_v0.1_summary.csv. Full raw output retained in local E02 v0.1 bundle.
 
-## E02 v0.1 equal-value partition benchmark (executed)
-- 40 deterministic irregular star-like polygon domains; 72×72 raster; approximately 1,852 in-domain samples/domain; four portions; three methods; 120 evaluations.
-- Compared equal-area vertical strips, equal-value vertical strips, and a discrete weighted power-diagram heuristic.
-- Mean value-imbalance CV: 0.11074, 0.00123, and 0.00384 respectively. Equal-value strips performed best for value balance in this specific design; power diagrams produced fewer interface grid edges (108.78 vs 170.43) and four connected raster components on average, but were substantially slower (~0.31 s vs <0.001 s).
-- This is a synthetic raster benchmark, not physical evidence. The power-diagram weighting is heuristic, topology/boundary measures are grid proxies, and bootstrap intervals are per-method mean intervals rather than paired inferential tests.
-- Code: experiments/e02_v01.py. Summary: results/e02_v0.1_summary.csv. Full raw 120-row output is retained in local archive ChisaLab-E02-v0.1.zip.
-- Report: docs/e02-v0.1-report.md.
+## E02 v0.2 multi-domain benchmark (executed)
+- Three connected domain families (irregular star, L-shape, dumbbell); 20 seeds per cell; k∈{2,4}; density contrast∈{0.5,2.0}; 48×48 grid.
+- 240 paired scenarios × 3 methods = 720 evaluations.
+- Methods: equal-value strips, heuristic weighted Euclidean power cells, connected greedy region growth.
+- Mean value-imbalance CV: 0.00219, 0.00584, 0.09481 respectively.
+- All-regions-connected rate: 90.0%, 87.5%, 100.0% respectively.
+- Mean boundary grid edges: 65.18, 49.73, 61.93 respectively.
+- Paired bootstrap (5,000 resamples, 240 paired scenarios) shows weighted power has more value imbalance than equal-value strips (difference +0.00366; 95% CI [0.00296,0.00444]) but fewer boundary edges (-15.45; 95% CI [-18.14,-12.98]). Connected growth ensures connectivity in all tested scenarios but has substantially greater value imbalance (+0.09263 vs strips; 95% CI [0.07844,0.10738]).
+- Interpretation: a clear equality/connectivity/boundary trade-off; no method dominates. Connected growth is a greedy baseline, not a global optimum; power-cell construction is heuristic.
+- Code: experiments/e02_v02.py. Report: docs/e02-v0.2-report.md. Aggregate summary: results/e02_v0.2_summary.csv. Paired comparisons: results/e02_v0.2_paired_comparisons.csv. Script generates the full 720-row raw output at results/e02_v0.2.csv.
+
+## Important limitations
+All computational data and parameters are synthetic, dimensionless, and uncalibrated to game lore. E01 v0.2 has edge-cost noise but not yet topology-observation errors, inferential confidence intervals, or full Pareto analysis. Full raw E01/E03 v0.2 outputs remain in the local experiment archive; only summaries are in GitHub. E02 uses raster proxies and heuristic algorithms; resolution sensitivity and stronger connected partition optimization remain open. Official archive/quest transcriptions need in-client capture before high-confidence quotation. Bibliographic existence is checked; full-text critical appraisal remains pending.
 
 ## Next milestone
-1. E02 v0.2: vary polygon families, portion count, density contrast and grid resolution; add connected-partition baselines and paired-seed comparisons.
+1. E02 v0.3: grid convergence, additional domain families and a stronger connected-balance optimizer; stratified Pareto analysis.
 2. Upgrade E01 with topology false-positive/false-negative observations, paired confidence intervals, and Pareto analysis.
 3. Capture/version-tag exact in-game archive and quest evidence.
 4. Validate E03 via continuation and long-horizon convergence; retain as exploratory unless assumptions can be defended.
