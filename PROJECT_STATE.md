@@ -231,3 +231,6 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 
 ## Publication candidate preflight (2026-12-21)
 - Inspected 28-page PDF overview and page 2 at larger scale; found heading/body overlaps. Removed sectsty overrides and used explicit ctex heading spacing. Rebuilt 31-page candidate and visually checked corrected page 2. All 11 Markdown figure paths resolve; independently checked illustrative EVPI = 0.03. Packaged PDF, Markdown, build files, figures, SHA256 manifest and two existing evidence archives locally; ZIP integrity passed. No new experiments or source claims. Full-resolution page QA, official artwork permissions and remote binary archive still pending.
+
+## A4 and original cover candidate
+- Verified local 28-page A4 body, added original black/red/white graph-themed cover (no third-party artwork), producing 29-page PDF. Inspected cover rendering and verified extracted text of all 28 body pages unchanged. Local ZIP of 22 entries passed integrity test; includes cover PDF, body, combined PDF, Markdown and evidence. Full-resolution body visual QA, cover generation script, official artwork permissions and remote binary archive remain pending. No new experiments.
