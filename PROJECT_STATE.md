@@ -156,3 +156,6 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 
 ## E05 phase-coordinate audit
 - Actual local corrected RK4 rerun reproduces 49 scan classifications and two distinct period-4 candidates at three resolutions across seven initial states. See docs/e05-phase-coordinate-audit.md. Historical scalar and basin scripts use inconsistent phase step; exclude old Floquet radii and basin fractions pending corrected rerun. Initial-state assignments sensitive to resolution. Local scan CSV retained; raw not committed.
+
+## E05 corrected local stability closure
+- Actual DOP853 variational integration and root refinement: 14 evaluations, two distinct minimal period-four orbit candidates, spectral radius .198311096, max closure residual 1.03e-13. See docs/e05-corrected-stability.md and experiments/e05_stability_verify.py. Old feedback, Floquet and basin claims excluded; no global basin inference. Local CSV retained. Chapter 7 bounded numerical evidence ready. E01/E02/E03 provenance, E07 footage and primary source checks remain open.
