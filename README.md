@@ -2,18 +2,21 @@
 
 鸣潮·千咲科学研究计划
 
-An independent evidence-led theoretical and computational study inspired by Chisa's Eye of Unraveling.
+**Governing programme:** 千咲解弦共鸣的结构信息理论、拓扑干涉与非线性动力学研究 (*Unraveling Structural Information Theory, USIT*).
+
+This independent evidence-led theoretical and computational project follows the original proposal preserved in [docs/original-usit-scope-v0.1.md](docs/original-usit-scope-v0.1.md). The 12-chapter USIT programme is authoritative. The later structural-diagnosis and constrained-intervention framework is a focused subset, not a replacement.
 
 ## Current milestone
 
-- ChisaLab v0.2 exploratory structural-intervention benchmark completed.
-- E02 v0.1 equal-value partition benchmark completed (40 domains, 120 evaluations).
-- E02 v0.2 multi-domain constrained partition benchmark completed (240 paired scenarios, 720 evaluations), comparing equal-value strips, weighted power cells and connected greedy growth.
-- Official-canon evidence register v1.0 and research framework v1.0 established.
+- Original USIT scope and its five theoretical modules / 12-chapter outline preserved.
+- E01 topology-observation experiment expanded to 2,400 evaluations across three graph families, 50 paired seeds and four symmetric false-positive/false-negative levels. See [validation report](docs/e01-topology-observation-validation.md).
+- E02 CPBM expanded to 192 paired scenarios and 960 method evaluations across four domain families, three grid resolutions and four seeds. See [confirmatory report](docs/e02-v0.3-confirmatory-expansion.md).
+- Paired bootstrap summaries and confidence intervals are archived under `results/`.
+- Synthetic simulations remain dimensionless and uncalibrated; no result is a measurement of Chisa or a claim about real physics.
 
-## Important distinction
+## Research boundaries
 
-Official canon, gameplay descriptions, community-transcribed in-game text, real-world scientific theory, project hypotheses, and synthetic simulation results are kept separate. Simulations use synthetic, dimensionless, uncalibrated parameters; they are not measurements of Chisa or claims about real physics.
+Official canon, gameplay descriptions, community-transcribed in-game text, real-world scientific theory, project hypotheses and synthetic simulation results are kept separate. In-client capture of the NHA report and quest chronology remains pending. Bibliographic existence checks do not replace full-text methodological appraisal.
 
 ## Reproduce
 
@@ -25,23 +28,27 @@ python experiments/e01_v02.py
 python experiments/e02_v01.py
 python experiments/e02_v02.py
 python experiments/e03_v02.py
+python experiments/e01_topology_observation.py
+python experiments/e02_v03_confirmatory.py
 ```
 
 See:
+- `docs/original-usit-scope-v0.1.md`
 - `docs/chisa-canon-evidence-register-v1.0.md`
-- `docs/research-framework-v1.0.md`
+- `docs/research-framework-v1.0.md` (focused sub-framework)
 - `docs/foundational-bibliography-audit-v1.0.md`
-- `docs/e02-v0.1-report.md`
-- `docs/e02-v0.2-report.md`
-- `docs/chisalab-v0.2-report.md`
+- `docs/e01-topology-observation-validation.md`
+- `docs/e02-v0.3-confirmatory-expansion.md`
 - `PROJECT_STATE.md`
 
-## Roadmap
+## Remaining work
 
-1. E02 grid convergence and stronger connected-balance optimization.
-2. E01 topology-observation noise, uncertainty intervals and Pareto analysis.
-3. In-client verification of archive and quest evidence.
-4. Manuscript Markdown and PDF after validation.
+1. Stronger connected-partition baseline and larger-seed CPBM validation.
+2. Asymmetric topology error and missing-node E01 sensitivity.
+3. Primary-client verification of archive and quest evidence.
+4. Full-text scientific bibliography appraisal.
+5. E05 periodic-orbit experiments, E06 golden-ratio multiple-comparison audit, E07 gameplay state-transition capture.
+6. Integrate the complete 12-chapter USIT manuscript and produce Markdown/PDF.
 
 Research author: ChatGPT.
 
