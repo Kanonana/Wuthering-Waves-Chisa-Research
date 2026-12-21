@@ -150,3 +150,6 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - Chapter 10 theoretical draft: docs/chapter10-bond-identifiability.md; analytic binary-channel values computed in JS and archived in results/chapter10_binary_channel_analytic.csv. Conditional irreducibility, data processing, Bayes error and counterexample; no human data or universal psychological claim.
 - Four Bilibili release-day video candidates registered in results/e07_bilibili_candidate_sources.csv. Metadata only retrieved; no decoded frames, no measured timing, E07 empirical validation pending.
 - Next: E04 closure and independent numerical reproduction, source verification and original 12-chapter manuscript integration.
+
+## E04 bounded closure (2026-12-21)
+- Actual local DOP853 rerun of 49 withdrawal combinations: all labels agree with earlier RK45 CSV; maximum endpoint difference 3.53e-10. Raw local CSV, repository reproducible script and report docs/e04-final-verification.md. Conditional rectangular invariance certificate established; prevention distinct from recovery and withdrawal. E04 ready for chapter 6 within synthetic-model scope. Remaining evidence gates unchanged.
