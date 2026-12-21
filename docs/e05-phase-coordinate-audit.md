@@ -1,0 +1,5 @@
+# E05 independent phase-coordinate audit
+
+Actual local vectorized RK4 rerun, theta=omega*t, step 2*pi/N, RHS divided by omega exactly once. Historical scalar step and basin script instead use 2*pi/(omega*N) with phase RHS; these scripts are inconsistent with the intended forcing period. Preserve historical files but supersede their evidentiary status.
+
+49-point scan at N=100, 300 transient periods and 32 retained samples reproduces counts: 11 period-1, 1 period-4, 37 unresolved (mean recurrence threshold 1e-3, periods 1–8). At A=1, omega=.5, mu=1.2, seven initial conditions tested at N=100,200,400 after 600 transients all return period-4 candidates with mean four-period residual <=8e-16. Two distinct sets of x coordinates persist; at N=400 sorted sets approximately (.662176,.728881,1.810979,1.854620) and (1.313798,1.363841,1.829981,2.147684). Initial-condition assignments change with resolution for (3,2). Recurrence alone does not prove local stability. Historical Floquet radii and 188/253 basin counts are excluded pending corrected rerun. No bifurcation or chaos claim. Synthetic model only.
