@@ -6,6 +6,10 @@
 
 This independent evidence-led fan research project uses the seven-part reader-facing manuscript architecture in [docs/integrated-manuscript-architecture-v2.0.md](docs/integrated-manuscript-architecture-v2.0.md). The original 12-chapter USIT programme in [docs/original-usit-scope-v0.1.md](docs/original-usit-scope-v0.1.md) remains the scientific backbone and is mapped into the seven parts; it is preserved, not replaced. USIT is a project-proposed framework, not an established scientific theory.
 
+## Integrated manuscript readiness audit
+
+The seven-part manuscript architecture is now cross-mapped to the original 12-chapter USIT programme. The current evidence gate is recorded in [docs/manuscript-readiness-evidence-matrix-v2.0.md](docs/manuscript-readiness-evidence-matrix-v2.0.md). It distinguishes executed synthetic studies, bounded mathematical results, descriptive audits, text-derived abstractions and the planned E08–E10 character-focused studies. Several raw datasets remain in local archives and are not yet published in this repository; historical E05 feedback/basin claims and E02 v0.2 inferential claims are excluded pending correction/reproduction.
+
 ## Current milestone
 
 - Seven-part public-facing manuscript architecture v2.0 established; original USIT five-module / 12-chapter research backbone preserved and cross-mapped.
