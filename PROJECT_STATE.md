@@ -221,3 +221,7 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 ## Reader-oriented layout review (2026-12-21)
 - Reopened local 22-page review Markdown/PDF. Added reading guide, recognition-versus-preference discussion and character-linked activity table; retained 11 figures and seven parts. Built 25-page PDF with red section headings and running headers; rendered all pages and inspected overview. Source ZIP integrity passed.
 - This is a layout review, not final release. Float placement produces sparse pages (notably 9 and 19); artwork and source verification remain pending. No new empirical results or source retrieval. Local source/PDF not yet committed.
+
+## Integrated copyediting milestone (2026-12-21)
+- Reopened actual edition Markdown. Added E08 steady-state retention sensitivity and E10 expected value of perfect preference information (0.03 illustrative utility units under uniform weight on [0.3,0.7]). No empirical claims.
+- Corrected heading hierarchy and paragraph boundaries, removed forced part breaks, pinned figures, and built 28-page PDF with Noto Serif CJK SC and DejaVu Serif; build log has zero missing-character warnings. Rendered page thumbnails and packaged Markdown, figures, theme and build script; ZIP integrity passed. Local deliverables only. Official artwork, primary-source audit and final visual QA remain open.
