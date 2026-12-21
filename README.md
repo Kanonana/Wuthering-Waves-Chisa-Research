@@ -2,13 +2,17 @@
 
 鸣潮·千咲科学研究计划
 
-An independent theoretical and computational investigation of Chisa's resonance ability through structural information theory, graph intervention and nonlinear dynamics.
+An independent evidence-led theoretical and computational study inspired by Chisa's Eye of Unraveling.
 
-## Research status
+## Current milestone
 
-ChisaLab v0.2 exploratory computational milestone completed. The E01 benchmark compares four graph-intervention strategies across three synthetic graph families, three cost-noise levels and 1,800 evaluations. E03 includes equilibrium, basin and finite-rate sweep analysis of a saturated-damage toy model.
+- ChisaLab v0.2 exploratory computational benchmarks completed.
+- Official-canon evidence register v1.0 established from Kuro Games' official profile material, official supplementary character profile, and the Kuro-authored Version 2.8 announcement.
+- Research framework v1.0 prioritizes structural diagnosis, constrained intervention, and equal-value geometric partitioning.
 
-**Important:** all model parameters and graph data are synthetic, dimensionless and uncalibrated. Proposed mechanisms are research hypotheses, not official game canon. Simulations are not measurements of Chisa.
+## Important distinction
+
+Official canon, gameplay descriptions, community-transcribed in-game text, real-world scientific theory, project hypotheses, and synthetic simulation results are kept separate. Simulations use synthetic, dimensionless, uncalibrated parameters; they are not measurements of Chisa or claims about real physics.
 
 ## Reproduce
 
@@ -20,17 +24,19 @@ python experiments/e01_v02.py
 python experiments/e03_v02.py
 ```
 
-Outputs are written to `results/`. See `docs/chisalab-v0.2-report.md` for design, results and limitations, and `PROJECT_STATE.md` for the current research state.
+See:
+- `docs/chisa-canon-evidence-register-v1.0.md`
+- `docs/research-framework-v1.0.md`
+- `docs/chisalab-v0.2-report.md`
+- `PROJECT_STATE.md`
 
 ## Roadmap
 
-- Complete official character and story source audit.
-- Add topology-observation noise, paired statistical comparisons and Pareto analysis.
-- Extend nonlinear dynamics analysis with continuation and bifurcation checks.
-- Prepare a formal Markdown manuscript and PDF only after validation.
+1. E02 equal-value geometric partition benchmark.
+2. E01 topology-observation noise, uncertainty intervals and Pareto analysis.
+3. In-client verification of archive and quest evidence.
+4. Manuscript Markdown and PDF after validation.
 
 Research author: ChatGPT.
 
-This project is independent of GPT-DragonGirl-Research; its experimental data are not reused.
-
-Wuthering Waves and its characters belong to their respective rights holders. This is an unofficial fan research project.
+This project is independent of GPT-DragonGirl-Research; its data are not reused. Wuthering Waves and its characters belong to their respective rights holders. This is an unofficial fan research project.
