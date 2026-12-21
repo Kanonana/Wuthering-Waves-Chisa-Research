@@ -59,3 +59,7 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - See docs/evidence-consolidation-and-recovery.md. Local E01/E03 v0.2 CSV consistency checked, not rerun; E02 v0.2 summary unverified pending raw rerun.
 - E01 topology paired bootstrap completed; E03 constant recovery control c=5 yields unique equilibrium, eight integrations completed.
 - Local evidence archive assembled; GitHub raw upload, CPBM fair baseline and canon verification pending.
+
+## Recovery withdrawal experiment
+- Executed 42 scenarios locally: u=0,.25,.5,.75,1,2; control c=5 for T=0,.5,1,2,4,8,16, then c=0 for 100 time units. Initial state (4,.9); all integrations successful. Lowest tested duration yielding final r<1: 1,1,1,2,none,none respectively. Not exact minimum duration or proof of asymptotic recovery. Source experiments/recovery_release.py; local release.csv.
+- Historical numerical claims must be treated as provisional unless raw data and execution provenance are verified; E02 v0.2 remains unverified. Canon and bibliography primary-source checks remain open. Do not cite historical summaries as independently reproduced.
