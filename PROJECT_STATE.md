@@ -178,3 +178,13 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 
 ## Manuscript v0.7 character integration
 - Reopened v0.6 Markdown and directly rechecked developer PlayStation Blog and About Chisa Notion text (publisher unverified). Added character background, cafe protection, everyday cake partition thought experiment, detective interests and relational interpretation across chapters 1,2,4,7,10,12. Original 12 chapters and ten figures retained. Local 19-page PDF built with XeLaTeX; page 4 rendered and inspected, ZIP integrity checked. No new experiments; no character images embedded. Full bibliography/provenance audit and manuscript repository archive still pending.
+
+
+## Integrated manuscript architecture v2.0 (2026-12-21)
+- Added `docs/integrated-manuscript-architecture-v2.0.md` as the editorial crosswalk for the newly approved seven-part public-facing manuscript.
+- Reconciled the new seven-part structure with the original 12-chapter USIT programme: the seven parts are the reader-facing organization; the original chapters and E01–E07 remain the scientific backbone and are mapped into Parts III, IV and VII. Neither outline is discarded.
+- Part V contains exactly two standalone daily-life studies: E08, hygiene/odour thought experiment strictly while Chisa is in Honami; and E09, plausible cat-affinity hypotheses grounded in the official supplementary profile.
+- Part VI contains E10, a respectful character-grounded relationship strategy and explicitly playful/non-validated CWMI rubric.
+- The wardrobe/collaboration-clothing concept is not a standalone study.
+- Length estimate 59–93 pages including appendices is a planning range, not a quota.
+- Current work milestone: establish this architecture before continuing the full source audit and manuscript consolidation. Existing manuscript v0.7 is a local milestone and not yet a repository-archived final deliverable.
