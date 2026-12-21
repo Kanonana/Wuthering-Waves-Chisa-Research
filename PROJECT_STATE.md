@@ -217,3 +217,7 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 ## Integrated PDF review edition (2026-12-21)
 - Reopened expanded local Markdown; added abstract, keywords, contents, part page breaks and corrected appendix figure index (11 figures). Built 22-page A4 PDF with XeLaTeX; visually inspected pages 1 and 15. Local PDF and source archive delivered in chat; not final publication.
 - Remaining: official artwork and source permissions, fuller character-focused narrative, complete page-by-page QA, source-to-data verification and repository manuscript archive. No new experiments or external source checks this turn.
+
+## Reader-oriented layout review (2026-12-21)
+- Reopened local 22-page review Markdown/PDF. Added reading guide, recognition-versus-preference discussion and character-linked activity table; retained 11 figures and seven parts. Built 25-page PDF with red section headings and running headers; rendered all pages and inspected overview. Source ZIP integrity passed.
+- This is a layout review, not final release. Float placement produces sparse pages (notably 9 and 19); artwork and source verification remain pending. No new empirical results or source retrieval. Local source/PDF not yet committed.
