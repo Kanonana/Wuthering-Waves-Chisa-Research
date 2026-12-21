@@ -137,3 +137,8 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - Both values belong to the same S1 effect and are treated as one dependent candidate motif, not independent hits.
 - 61.80% differs from 100/phi by about 0.003399 percentage points; 61,803 differs from 100000/phi by about 0.398875. These are descriptive numerical similarities only; scale selection and post-selection prevent inferential claims.
 - No p-value or developer-intent claim is made. E06 next requires a version-tagged full Chisa parameter inventory, primary client captures, pre-registered candidate transforms, dependence groups, and an appropriate null model / multiple-comparison correction.
+
+## E06 chapter-8 bounded conclusion (2026-12-21)
+- Official guide indexed text directly retrieved for S1; secondary mirrors corroborate. Full six-chain inventory: 17 explicit effect quantities, 11 percentages, one rounded reciprocal-phi match. S1 fixed damage and HP floor are one dependent motif.
+- See docs/e06-chain-audit-conclusion.md and results/e06_chain_inventory.csv. Arithmetic and illustrative multiplicity sensitivity computed in JS; no inferential p-value. Full skill-level inventory, version-tagged client capture and confirmatory null model remain open. Bounded descriptive chapter-8 audit closed; proceed to E07 without claiming full statistical validation.
+- Prior numerical experiment outputs, including E05, require independent execution and provenance checks before manuscript acceptance; repository presence alone does not verify execution.
