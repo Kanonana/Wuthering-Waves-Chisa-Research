@@ -75,3 +75,11 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 ## Manuscript integration
 - docs/manuscript-integration-gate.md: matched CPBM baseline comparison, 144 scenarios, 288 new evaluations; primary text of two character sources retrieved.
 - Local Chinese integration draft created. E02 v0.2 rerun, client archive, scientific full-text appraisal, raw upload and final PDF remain pending; do not claim completion.
+
+
+## E02 v0.3 resolution/domain pilot (2026-12-21)
+- docs/e02-v0.3-resolution-pilot.md records a new 96-scenario / 480-evaluation synthetic pilot across disk, annulus, L-shape and dumbbell domains; resolutions 24,40,56; k=2,4; density contrast 0.5,2.0.
+- CPBM maintained 100% connectedness in tested cases; balance/boundary trade-off remains. Equal-value strips had lowest pooled CV but lower connectedness (86.46%). No method dominates.
+- Sweep-budget sensitivity shows lambda=0.02 CV changes from 0.01551 at 4 sweeps to 0.00250 at 16 sweeps on a small matched subset. Fixed sweep budget confounds resolution analysis; no convergence claim.
+- Raw CSV, scripts and complete local archive are available in the conversation deliverable; GitHub currently contains report and aggregate summary only.
+- This work is placed under the original 12-chapter USIT outline: primarily Chapter 4 and Chapter 9. The initial USIT project proposal remains the governing scope; later structural-diagnosis framework is subordinate, not a replacement.
