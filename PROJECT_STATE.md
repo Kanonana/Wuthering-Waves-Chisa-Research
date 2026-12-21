@@ -44,3 +44,8 @@ All computational data and parameters are synthetic, dimensionless, and uncalibr
 5. Publish full reproducible raw outputs and then prepare manuscript Markdown/PDF.
 
 No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Research.
+
+## Integrated research workflow and progress
+- User requests substantial integrated milestones rather than fragmented releases; combine related theory, experiments, analysis and archiving, minimize intermediate reports.
+- See docs/integrated-research-audit.md for CPBM validation audit (432 local rows), E03 equilibrium stability and numerical stationary points, and E04 scalar robust-invariance theorem.
+- CPBM resolution sensitivity remains unresolved; raw local data and source not yet published. E01 topology-noise experiments remain pending.
