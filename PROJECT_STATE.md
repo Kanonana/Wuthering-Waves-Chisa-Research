@@ -163,3 +163,6 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 ## Manuscript evidence gate
 - Local raw CSV inspection: 9390 E01–E03 rows across five files; no duplicate complete rows. Not a fresh rerun. E01/E02 descriptive only; source equivalence pending. See docs/manuscript-evidence-gate-final.md.
 - E07 alternate YouTube sources located, wiki text directly retrieved; no decoded frames. Proceed to original 12-chapter draft with explicit evidence limitations, no fabricated measurements.
+
+## Revised E07 formal verification
+- User approved replacing video-dependent experiment. Actual JS finite-state enumeration at grid steps 5,10,20; source, CSV and report committed. All checks concern encoded abstraction only. Video observation optional future work, no longer manuscript gate. Proceed to original 12-chapter manuscript; primary source verification remains pending.
