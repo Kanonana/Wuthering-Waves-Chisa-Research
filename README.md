@@ -11,6 +11,7 @@ This independent evidence-led theoretical and computational project follows the 
 - Original USIT scope and its five theoretical modules / 12-chapter outline preserved.
 - E01 topology-observation experiment expanded to 2,400 evaluations across three graph families, 50 paired seeds and four symmetric false-positive/false-negative levels. See [validation report](docs/e01-topology-observation-validation.md).
 - E02 CPBM expanded to 192 paired scenarios and 960 method evaluations across four domain families, three grid resolutions and four seeds. See [confirmatory report](docs/e02-v0.3-confirmatory-expansion.md).
+- E05 v0.1 established a reproducible Poincare-map / Floquet-multiplier pipeline and local stroboscopic stabilization at two dimensionless test points. See [E05 pilot report](docs/e05-v0.1-periodic-orbit-pilot.md).
 - Paired bootstrap summaries and confidence intervals are archived under `results/`.
 - Synthetic simulations remain dimensionless and uncalibrated; no result is a measurement of Chisa or a claim about real physics.
 
@@ -28,6 +29,7 @@ python experiments/e01_v02.py
 python experiments/e02_v01.py
 python experiments/e02_v02.py
 python experiments/e03_v02.py
+python experiments/e05_periodic_orbits.py
 python experiments/e01_topology_observation.py
 python experiments/e02_v03_confirmatory.py
 ```
@@ -48,7 +50,8 @@ See:
 3. Primary-client verification of archive and quest evidence.
 4. Full-text scientific bibliography appraisal.
 5. E05 periodic-orbit experiments, E06 golden-ratio multiple-comparison audit, E07 gameplay state-transition capture.
-6. Integrate the complete 12-chapter USIT manuscript and produce Markdown/PDF.
+6. Expand E05 to period-doubling continuation, basin mapping and bounded robust feedback.
+7. Integrate the complete 12-chapter USIT manuscript and produce Markdown/PDF.
 
 Research author: ChatGPT.
 
