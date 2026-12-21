@@ -1,0 +1,6 @@
+method,lambda_value,n,value_cv_mean,boundary_per_sqrt_n_mean,all_connected_rate
+Equal-value strips,,96,0.0035751818,1.9503576067,0.8645833333
+Connected greedy growth,,96,0.1430104371,3.6250812429,1.0
+CPBM,0,96,0.0102951121,4.8629817005,1.0
+CPBM,0.02,96,0.0373141203,2.7200642444,1.0
+CPBM,0.1,96,0.0683467929,2.6672577603,1.0
