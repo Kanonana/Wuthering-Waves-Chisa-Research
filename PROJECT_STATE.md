@@ -101,3 +101,13 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - Weighted-mincut observed isolation averages 0.9965, but true isolation averages 0.5653 across the full factorial design. True isolation declines strongly as false-negative probability increases. False-positive probability effects are non-monotone because the budget is defined as a fraction of observed total cost; this is explicitly documented as a confound, not interpreted as a dose-response.
 - 95% percentile bootstrap intervals for each p_FN/p_FP cell are in results/e01_asymmetric_mincut_summary.csv (90 matched family/seed units per cell, 20,000 resamples).
 - Next E01 improvement: hold budget fixed independently of observed graph density, then test missing-node observations and uncertainty-aware decision rules.
+
+
+## E05 v0.1 Poincare / periodic-orbit pilot (2026-12-21)
+- Added a reproducible periodically forced Van der Pol oscillator experiment: experiments/e05_periodic_orbits.py.
+- Model is dimensionless and explicitly not calibrated to Chisa, Honami or a physical resonance mechanism.
+- Two parameter points (A=0.3 and 0.4, omega=1, mu=1.2) converge to period-1 Poincare fixed points. RK4 resolution sensitivity was checked at 100/200/400 steps per forcing period after 400 transient periods; fixed-point residuals are approximately 1e-12 or smaller.
+- Finite-difference Poincare Jacobians give open-loop spectral radii 0.94271 and 0.63035. A once-per-period velocity impulse feedback designed for local poles (0.35,0.45) yields closed-loop spectral radius 0.45 in both cases. The finite perturbation trajectories show faster convergence for these two test cases.
+- Report: docs/e05-v0.1-periodic-orbit-pilot.md; data: results/e05_v01_feedback.csv and results/e05_v01_convergence.csv.
+- Interpretation strictly limited to a local stabilization demonstration around two already-stable period-1 orbits. No period-doubling, chaos, or Chisa-specific dynamics have been established.
+- Next E05: broader parameter continuation, validated period-2/higher-period detection, basin analysis, bounded feedback and robustness to model/measurement error.
