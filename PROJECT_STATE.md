@@ -128,3 +128,12 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - 441/441 trajectories remained finite and were assigned to one of the two reference period-4 cycles: 188 (42.63%) to attractor A and 253 (57.37%) to attractor B. These are finite-grid sample proportions, not invariant basin probabilities.
 - The reproducible script writes pointwise assignments to results/e05_v03_basin_grid.csv when run; the committed results/e05_v03_basin_summary.csv stores aggregate counts.
 - Next: refine basin boundary with denser/adaptive grids, verify stability under numerical-method changes, and map period-4 continuation with bounded intervention.
+
+
+## E06 v0.1 golden-ratio audit initiated (2026-12-21)
+- Returned to the governing original 12-chapter USIT outline: E05 is treated as a Chapter 7 stage result; current work moves to Chapter 8 / E06 rather than expanding E05 indefinitely.
+- Added docs/e06-v0.1-golden-ratio-audit.md, experiments/e06_golden_ratio_audit.py and results/e06_v01_candidate_ledger.csv.
+- Initial official-guide search-index lead: Kuro Games Wuthering Waves Guide Chisa page (role_id=1508) exposes S1 values 61,803 fixed Havoc DMG and 61.80% target-HP lower bound. The page is JS-rendered and not fully extractable in this audit; exact in-client/page capture remains pending.
+- Both values belong to the same S1 effect and are treated as one dependent candidate motif, not independent hits.
+- 61.80% differs from 100/phi by about 0.003399 percentage points; 61,803 differs from 100000/phi by about 0.398875. These are descriptive numerical similarities only; scale selection and post-selection prevent inferential claims.
+- No p-value or developer-intent claim is made. E06 next requires a version-tagged full Chisa parameter inventory, primary client captures, pre-registered candidate transforms, dependence groups, and an appropriate null model / multiple-comparison correction.
