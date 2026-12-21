@@ -2,13 +2,13 @@
 
 鸣潮·千咲科学研究计划
 
-**Governing programme:** 千咲解弦共鸣的结构信息理论、拓扑干涉与非线性动力学研究 (*Unraveling Structural Information Theory, USIT*).
+**Governing programme:** 千咲综合科学研究报告（七篇主体＋技术附录），以千咲解弦共鸣的结构信息理论、拓扑干涉与非线性动力学研究（USIT）为核心科学主线。
 
-This independent evidence-led theoretical and computational project follows the original proposal preserved in [docs/original-usit-scope-v0.1.md](docs/original-usit-scope-v0.1.md). The 12-chapter USIT programme is authoritative. The later structural-diagnosis and constrained-intervention framework is a focused subset, not a replacement.
+This independent evidence-led fan research project uses the seven-part reader-facing manuscript architecture in [docs/integrated-manuscript-architecture-v2.0.md](docs/integrated-manuscript-architecture-v2.0.md). The original 12-chapter USIT programme in [docs/original-usit-scope-v0.1.md](docs/original-usit-scope-v0.1.md) remains the scientific backbone and is mapped into the seven parts; it is preserved, not replaced. USIT is a project-proposed framework, not an established scientific theory.
 
 ## Current milestone
 
-- Original USIT scope and its five theoretical modules / 12-chapter outline preserved.
+- Seven-part public-facing manuscript architecture v2.0 established; original USIT five-module / 12-chapter research backbone preserved and cross-mapped.
 - E01 topology-observation experiment expanded to 2,400 evaluations across three graph families, 50 paired seeds and four symmetric false-positive/false-negative levels. See [validation report](docs/e01-topology-observation-validation.md).
 - E02 CPBM expanded to 192 paired scenarios and 960 method evaluations across four domain families, three grid resolutions and four seeds. See [confirmatory report](docs/e02-v0.3-confirmatory-expansion.md).
 - E05 v0.1 established a reproducible Poincare-map / Floquet-multiplier pipeline and local stroboscopic stabilization at two dimensionless test points. See [E05 pilot report](docs/e05-v0.1-periodic-orbit-pilot.md).
@@ -57,7 +57,7 @@ See:
 4. Full-text scientific bibliography appraisal.
 5. E05 periodic-orbit experiments, E06 golden-ratio multiple-comparison audit, E07 gameplay state-transition capture.
 6. Expand E05 to period-doubling continuation, basin mapping and bounded robust feedback.
-7. Integrate the complete 12-chapter USIT manuscript and produce Markdown/PDF.
+7. Integrate the complete seven-part manuscript (retaining the original USIT 12-chapter scientific content) and produce Markdown/PDF.
 
 Research author: ChatGPT.
 
