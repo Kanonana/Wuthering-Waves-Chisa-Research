@@ -49,3 +49,8 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - User requests substantial integrated milestones rather than fragmented releases; combine related theory, experiments, analysis and archiving, minimize intermediate reports.
 - See docs/integrated-research-audit.md for CPBM validation audit (432 local rows), E03 equilibrium stability and numerical stationary points, and E04 scalar robust-invariance theorem.
 - CPBM resolution sensitivity remains unresolved; raw local data and source not yet published. E01 topology-noise experiments remain pending.
+
+## Structural observation and fold analysis
+- docs/topology-noise-and-fold-analysis.md: E01 1200 new synthetic evaluations with symmetric edge-flip noise; observed mincut success diverges from true success. Local raw CSV/source not yet uploaded.
+- E03 rational polynomial root isolation and nondegenerate positive-drive saddle-node analysis completed. No character calibration.
+- CPBM fair comparison, full archive publication and primary-client evidence remain pending.
