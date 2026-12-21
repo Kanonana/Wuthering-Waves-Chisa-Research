@@ -6,7 +6,8 @@ An independent evidence-led theoretical and computational study inspired by Chis
 
 ## Current milestone
 
-- ChisaLab v0.2 exploratory computational benchmarks completed.
+- ChisaLab v0.2 exploratory structural-intervention benchmark completed.
+- E02 v0.1 equal-value partition benchmark executed on 40 synthetic irregular domains (120 method/domain evaluations). See `docs/e02-v0.1-report.md`.
 - Official-canon evidence register v1.0 established from Kuro Games' official profile material, official supplementary character profile, and the Kuro-authored Version 2.8 announcement.
 - Research framework v1.0 prioritizes structural diagnosis, constrained intervention, and equal-value geometric partitioning.
 
