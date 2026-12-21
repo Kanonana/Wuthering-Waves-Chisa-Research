@@ -20,8 +20,16 @@ Independent Chisa research project; default branch: main. Previous GPT-DragonGir
 ## Important limitations
 All computational data and parameters are synthetic, dimensionless, and uncalibrated to game lore. E01 v0.2 has edge-cost noise but not yet topology-observation errors, inferential confidence intervals, or full Pareto analysis. Full raw E01/E03 v0.2 outputs remain in the local experiment archive; only summaries are in GitHub. Official archive/quest transcriptions need in-client capture before high-confidence quotation. Bibliographic existence is checked; full-text critical appraisal remains pending.
 
+## E02 v0.1 equal-value partition benchmark (executed)
+- 40 deterministic irregular star-like polygon domains; 72×72 raster; approximately 1,852 in-domain samples/domain; four portions; three methods; 120 evaluations.
+- Compared equal-area vertical strips, equal-value vertical strips, and a discrete weighted power-diagram heuristic.
+- Mean value-imbalance CV: 0.11074, 0.00123, and 0.00384 respectively. Equal-value strips performed best for value balance in this specific design; power diagrams produced fewer interface grid edges (108.78 vs 170.43) and four connected raster components on average, but were substantially slower (~0.31 s vs <0.001 s).
+- This is a synthetic raster benchmark, not physical evidence. The power-diagram weighting is heuristic, topology/boundary measures are grid proxies, and bootstrap intervals are per-method mean intervals rather than paired inferential tests.
+- Code: experiments/e02_v01.py. Summary: results/e02_v0.1_summary.csv. Full raw 120-row output is retained in local archive ChisaLab-E02-v0.1.zip.
+- Report: docs/e02-v0.1-report.md.
+
 ## Next milestone
-1. Implement E02 equal-value geometric partition benchmark.
+1. E02 v0.2: vary polygon families, portion count, density contrast and grid resolution; add connected-partition baselines and paired-seed comparisons.
 2. Upgrade E01 with topology false-positive/false-negative observations, paired confidence intervals, and Pareto analysis.
 3. Capture/version-tag exact in-game archive and quest evidence.
 4. Validate E03 via continuation and long-horizon convergence; retain as exploratory unless assumptions can be defended.
