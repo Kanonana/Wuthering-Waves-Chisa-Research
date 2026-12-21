@@ -120,3 +120,11 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - Seven initial conditions converged to two distinct attracting period-4 cycles at this parameter point. Four-period return-map Floquet radii are approximately 0.19636 for both cycles. This is model-specific multistability, not a Chisa-specific result.
 - Scan summary and orbit-phase data committed under results/e05_v02_*.csv. The scan's unresolved cases retain their minimum recurrence residuals for audit.
 - Next: finer parameter continuation around the candidate, repeat scan at multiple resolutions and initial conditions, estimate basin fractions, and test bounded feedback / robustness.
+
+
+## E05 v0.3 basin sampling (2026-12-21)
+- Added experiments/e05_basin_map.py and docs/e05-v0.3-basin-sampling.md.
+- Sampled a 21×21 initial-condition grid over [-3,3]^2 at (mu,A,omega)=(1.2,1.0,0.5), using 600 transient forcing periods and RK4 with 400 steps per period.
+- 441/441 trajectories remained finite and were assigned to one of the two reference period-4 cycles: 188 (42.63%) to attractor A and 253 (57.37%) to attractor B. These are finite-grid sample proportions, not invariant basin probabilities.
+- The reproducible script writes pointwise assignments to results/e05_v03_basin_grid.csv when run; the committed results/e05_v03_basin_summary.csv stores aggregate counts.
+- Next: refine basin boundary with denser/adaptive grids, verify stability under numerical-method changes, and map period-4 continuation with bounded intervention.
