@@ -213,3 +213,7 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - Reopened actual integrated Markdown and expanded Parts II, V and VI. Retrieved publication records for Callewaert et al. 2014 (10.1128/AEM.01422-14), Humphrey et al. 2020 (10.1038/s41598-020-73426-0), and Laurenceau et al. 1998 (10.1037/0022-3514.74.5.1238).
 - Generated E08 four-scenario, 20-cycle analytic recurrence dataset (80 rows) and manuscript figure; explicitly distinguish pre/post reset, natural loss and fixed net generation. E09 competing hypotheses and encounter-count example; E10 utility sensitivity and minimax regret example. No empirical character or animal measurements.
 - Expanded Markdown and source ZIP delivered locally; final PDF, official art, full provenance and repository manuscript upload remain pending. No historical results overwritten.
+
+## Integrated PDF review edition (2026-12-21)
+- Reopened expanded local Markdown; added abstract, keywords, contents, part page breaks and corrected appendix figure index (11 figures). Built 22-page A4 PDF with XeLaTeX; visually inspected pages 1 and 15. Local PDF and source archive delivered in chat; not final publication.
+- Remaining: official artwork and source permissions, fuller character-focused narrative, complete page-by-page QA, source-to-data verification and repository manuscript archive. No new experiments or external source checks this turn.
