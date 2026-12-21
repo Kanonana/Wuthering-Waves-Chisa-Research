@@ -67,3 +67,7 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 ## Recovery withdrawal validation
 - docs/recovery-withdrawal-validation.md: 49 executed scenarios, all successful; low endpoint recovery depends on drive and duration. Local raw CSV/source available, not yet uploaded.
 - E02 v0.2 numerical claims remain unverified; exclude from manuscript until reproduced. Primary canon and bibliography verification pending.
+
+## Independent reproduction audit
+- docs/independent-reproduction-audit.md: 2190 local rerun evaluations/integrations/steps; E01 v0.2 and E03 v0.2 CSVs byte-identical, E02 v0.1 core metrics reproduced. Local archive with hashes and environment created, not uploaded. Remote source equivalence not established.
+- E02 v0.2 remains provisional; stale heap priorities and shared-seed bootstrap dependence identified. Canon verification and CPBM fair comparison pending.
