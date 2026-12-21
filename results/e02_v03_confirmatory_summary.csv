@@ -1,0 +1,6 @@
+method,lambda_value,n,value_cv_mean,boundary_per_sqrt_n_mean,all_connected_rate,mean_moves,max_value_dev_pct_mean
+CPBM,0.0,192,0.00238617,4.97557516,1,92.6979,0.34164
+CPBM,0.02,192,0.01750757,2.69115303,1,82.9896,2.41634
+CPBM,0.1,192,0.05464714,2.60619749,1,67.6563,7.34982
+connected_growth,baseline,192,0.14746728,3.68771598,1,0,20.46631
+equal_value_strips,baseline,192,0.00357876,1.97817537,0.848958,0,0.48451
