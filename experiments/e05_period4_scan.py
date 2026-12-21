@@ -61,15 +61,14 @@ def scan_grid(amplitudes, omegas, n_steps=100, transient=300, keep=32):
     seq=np.stack(seq,axis=1)
     rows=[]
     for j,(a,w) in enumerate(params):
-        period=0; recurrence=np.inf
-        for p in range(1,9):
-            err=float(np.mean(np.linalg.norm(
-                seq[j,-16:]-seq[j,-16-p:-p],axis=1)))
-            if err < 1e-3:
-                period=p; recurrence=err; break
+        errors=[float(np.mean(np.linalg.norm(
+            seq[j,-16:]-seq[j,-16-p:-p],axis=1))) for p in range(1,9)]
+        period=next((p+1 for p,e in enumerate(errors) if e < 1e-3),0)
+        recurrence=errors[period-1] if period else min(errors)
         rows.append({"amplitude":a,"omega":w,
                      "detected_period":period,
                      "recurrence_error":recurrence,
+                     "minimum_recurrence_error":min(errors),
                      "classification":"period-"+str(period) if period else "unresolved"})
     return rows
 
