@@ -54,3 +54,8 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - docs/topology-noise-and-fold-analysis.md: E01 1200 new synthetic evaluations with symmetric edge-flip noise; observed mincut success diverges from true success. Local raw CSV/source not yet uploaded.
 - E03 rational polynomial root isolation and nondegenerate positive-drive saddle-node analysis completed. No character calibration.
 - CPBM fair comparison, full archive publication and primary-client evidence remain pending.
+
+## Evidence consolidation and recovery
+- See docs/evidence-consolidation-and-recovery.md. Local E01/E03 v0.2 CSV consistency checked, not rerun; E02 v0.2 summary unverified pending raw rerun.
+- E01 topology paired bootstrap completed; E03 constant recovery control c=5 yields unique equilibrium, eight integrations completed.
+- Local evidence archive assembled; GitHub raw upload, CPBM fair baseline and canon verification pending.
