@@ -153,3 +153,6 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 
 ## E04 bounded closure (2026-12-21)
 - Actual local DOP853 rerun of 49 withdrawal combinations: all labels agree with earlier RK45 CSV; maximum endpoint difference 3.53e-10. Raw local CSV, repository reproducible script and report docs/e04-final-verification.md. Conditional rectangular invariance certificate established; prevention distinct from recovery and withdrawal. E04 ready for chapter 6 within synthetic-model scope. Remaining evidence gates unchanged.
+
+## E05 phase-coordinate audit
+- Actual local corrected RK4 rerun reproduces 49 scan classifications and two distinct period-4 candidates at three resolutions across seven initial states. See docs/e05-phase-coordinate-audit.md. Historical scalar and basin scripts use inconsistent phase step; exclude old Floquet radii and basin fractions pending corrected rerun. Initial-state assignments sensitive to resolution. Local scan CSV retained; raw not committed.
