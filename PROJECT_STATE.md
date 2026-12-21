@@ -63,3 +63,7 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 ## Recovery withdrawal experiment
 - Executed 42 scenarios locally: u=0,.25,.5,.75,1,2; control c=5 for T=0,.5,1,2,4,8,16, then c=0 for 100 time units. Initial state (4,.9); all integrations successful. Lowest tested duration yielding final r<1: 1,1,1,2,none,none respectively. Not exact minimum duration or proof of asymptotic recovery. Source experiments/recovery_release.py; local release.csv.
 - Historical numerical claims must be treated as provisional unless raw data and execution provenance are verified; E02 v0.2 remains unverified. Canon and bibliography primary-source checks remain open. Do not cite historical summaries as independently reproduced.
+
+## Recovery withdrawal validation
+- docs/recovery-withdrawal-validation.md: 49 executed scenarios, all successful; low endpoint recovery depends on drive and duration. Local raw CSV/source available, not yet uploaded.
+- E02 v0.2 numerical claims remain unverified; exclude from manuscript until reproduced. Primary canon and bibliography verification pending.
