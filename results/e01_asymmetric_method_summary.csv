@@ -1,0 +1,5 @@
+method,n,true_isolation_rate,observed_isolation_after,protected_internal_edges_removed,false_positive_interventions
+edge_betweenness,1440,0.08889,0.12222,3.18194,4.34861
+lowest_observed_cost,1440,0.03611,0.02292,11.56111,6.25347
+random,1440,0.00625,0.00972,6.27083,3.25903
+weighted_mincut,1440,0.56528,0.99653,3.24028,1.86389
