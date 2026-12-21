@@ -169,3 +169,6 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 
 ## Manuscript v0.3 local milestone
 - Local Markdown/PDF drafts v0.1 (7 pages), v0.2 (12 pages), v0.3 (15 pages); v0.3 retains original 12 chapters, 16 numbered equations and four existing figures. Seven new subsections on decision risk, safe action interface, fold conditions, transient bounds, map perturbation and relational identifiability. No new E01–E07 runs. Fixed subsection numbering and PDF missing-glyph warnings. Manuscript files not yet committed; official source and bibliography verification, historical provenance and full visual proofread remain pending.
+
+## Manuscript v0.5 local milestone
+- Read v0.4 Markdown and retained six existing figures. Added USIT conceptual framework, E01 algorithm comparison from local raw CSV, E07 macro state diagram and reachable-state counts from committed results. Ten figures, 19-page PDF, original 12 chapters; added section 9.6 on reproduction and figure provenance. All pages rendered for overview inspection; build log has no missing-glyph warnings. No new full experiment runs. Local source/PDF/ZIP not committed. Primary source and bibliography verification and historical provenance remain open.
