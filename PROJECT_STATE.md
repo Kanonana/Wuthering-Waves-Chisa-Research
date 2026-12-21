@@ -71,3 +71,7 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 ## Independent reproduction audit
 - docs/independent-reproduction-audit.md: 2190 local rerun evaluations/integrations/steps; E01 v0.2 and E03 v0.2 CSVs byte-identical, E02 v0.1 core metrics reproduced. Local archive with hashes and environment created, not uploaded. Remote source equivalence not established.
 - E02 v0.2 remains provisional; stale heap priorities and shared-seed bootstrap dependence identified. Canon verification and CPBM fair comparison pending.
+
+## Manuscript integration
+- docs/manuscript-integration-gate.md: matched CPBM baseline comparison, 144 scenarios, 288 new evaluations; primary text of two character sources retrieved.
+- Local Chinese integration draft created. E02 v0.2 rerun, client archive, scientific full-text appraisal, raw upload and final PDF remain pending; do not claim completion.
