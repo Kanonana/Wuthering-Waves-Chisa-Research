@@ -1,0 +1,13 @@
+noise,comparison,mean_difference,ci95_low,ci95_high,n
+0,random minus weighted_mincut,-0.986667,-1,-0.966667,150
+0,lowest_observed_cost minus weighted_mincut,-0.973333,-0.993333,-0.946667,150
+0,edge_betweenness minus weighted_mincut,-0.633333,-0.713333,-0.553333,150
+0.05,random minus weighted_mincut,-0.773333,-0.84,-0.706667,150
+0.05,lowest_observed_cost minus weighted_mincut,-0.753333,-0.82,-0.68,150
+0.05,edge_betweenness minus weighted_mincut,-0.7,-0.773333,-0.62,150
+0.15,random minus weighted_mincut,-0.38,-0.46,-0.306667,150
+0.15,lowest_observed_cost minus weighted_mincut,-0.36,-0.44,-0.28,150
+0.15,edge_betweenness minus weighted_mincut,-0.36,-0.433333,-0.28,150
+0.3,random minus weighted_mincut,-0.12,-0.173333,-0.066667,150
+0.3,lowest_observed_cost minus weighted_mincut,-0.12,-0.18,-0.066667,150
+0.3,edge_betweenness minus weighted_mincut,-0.113333,-0.166667,-0.06,150
