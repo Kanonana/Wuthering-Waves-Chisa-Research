@@ -35,4 +35,4 @@ The matrix is not monotone in p_FP because the budget is defined as a fraction o
 
 The main robust conclusion is that observed disconnection is not equivalent to true disconnection when edge detection has false negatives. This remains a stylized planted graph benchmark, not a general ranking of algorithms.
 
-Reproduce with `python experiments/e01_asymmetric_topology.py`; raw records are in `results/e01_asymmetric_topology.csv`.
+Reproduce with `python experiments/e01_asymmetric_topology.py`; the full raw CSV is in the downloadable local validation archive; summary tables are committed under `results/`.
