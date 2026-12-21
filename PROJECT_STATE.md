@@ -159,3 +159,7 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 
 ## E05 corrected local stability closure
 - Actual DOP853 variational integration and root refinement: 14 evaluations, two distinct minimal period-four orbit candidates, spectral radius .198311096, max closure residual 1.03e-13. See docs/e05-corrected-stability.md and experiments/e05_stability_verify.py. Old feedback, Floquet and basin claims excluded; no global basin inference. Local CSV retained. Chapter 7 bounded numerical evidence ready. E01/E02/E03 provenance, E07 footage and primary source checks remain open.
+
+## Manuscript evidence gate
+- Local raw CSV inspection: 9390 E01–E03 rows across five files; no duplicate complete rows. Not a fresh rerun. E01/E02 descriptive only; source equivalence pending. See docs/manuscript-evidence-gate-final.md.
+- E07 alternate YouTube sources located, wiki text directly retrieved; no decoded frames. Proceed to original 12-chapter draft with explicit evidence limitations, no fabricated measurements.
