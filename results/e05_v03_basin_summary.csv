@@ -1,0 +1,2 @@
+parameter_mu,amplitude_A,frequency_omega,grid_points,attractor_A_count,attractor_A_fraction,attractor_B_count,attractor_B_fraction,unclassified_count,transient_periods,rk4_steps_per_period
+1.2,1.0,0.5,441,188,0.426304,253,0.573696,0,600,400
