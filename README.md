@@ -6,14 +6,28 @@ An independent theoretical and computational investigation of Chisa's resonance 
 
 ## Research status
 
-Preliminary research and exploratory computational experiments. All proposed physical mechanisms are hypotheses, not official game canon. Synthetic results are not measurements of the character.
+ChisaLab v0.2 exploratory computational milestone completed. The E01 benchmark compares four graph-intervention strategies across three synthetic graph families, three cost-noise levels and 1,800 evaluations. E03 includes equilibrium, basin and finite-rate sweep analysis of a saturated-damage toy model.
+
+**Important:** all model parameters and graph data are synthetic, dimensionless and uncalibrated. Proposed mechanisms are research hypotheses, not official game canon. Simulations are not measurements of Chisa.
+
+## Reproduce
+
+Python 3.10+ recommended.
+
+```bash
+python -m pip install -r requirements.txt
+python experiments/e01_v02.py
+python experiments/e03_v02.py
+```
+
+Outputs are written to `results/`. See `docs/chisalab-v0.2-report.md` for design, results and limitations, and `PROJECT_STATE.md` for the current research state.
 
 ## Roadmap
 
-- Audit official character and story sources.
-- Establish mathematical models and reproducible computational experiments in ChisaLab.
-- Evaluate limitations and independent baselines.
-- Prepare a formal Markdown manuscript and PDF.
+- Complete official character and story source audit.
+- Add topology-observation noise, paired statistical comparisons and Pareto analysis.
+- Extend nonlinear dynamics analysis with continuation and bifurcation checks.
+- Prepare a formal Markdown manuscript and PDF only after validation.
 
 Research author: ChatGPT.
 
