@@ -228,3 +228,6 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 
 ## Primary-source recheck (2026-12-21)
 - Directly reopened publisher-authored PlayStation Blog version 2.8 article and About Chisa Notion text. Confirmed publisher attribution and character/Honami descriptions; supplementary page describes no cat ownership and spontaneous cat approaches, but publisher identity remains unverified. Updated local manuscript E09 and source audit appendix; rebuilt 28-page PDF. Official artwork not embedded because redistribution permission remains unresolved. No new empirical experiments.
+
+## Publication candidate preflight (2026-12-21)
+- Inspected 28-page PDF overview and page 2 at larger scale; found heading/body overlaps. Removed sectsty overrides and used explicit ctex heading spacing. Rebuilt 31-page candidate and visually checked corrected page 2. All 11 Markdown figure paths resolve; independently checked illustrative EVPI = 0.03. Packaged PDF, Markdown, build files, figures, SHA256 manifest and two existing evidence archives locally; ZIP integrity passed. No new experiments or source claims. Full-resolution page QA, official artwork permissions and remote binary archive still pending.
