@@ -1,0 +1,9 @@
+# E06 bounded completion — resonance-chain numerical audit
+
+Retrieved 2026-12-21. Official guide indexed text confirms S1 values: https://wuwaguide.kurogames.com/en/?role_id=1508 . Complete S1–S6 numeric effect inventory transcribed from https://wuwa.incin.net/resonators/1508 and cross-checked against https://www.prydwen.gg/wuthering-waves/characters/chisa . These secondary mirrors are not independent game observations; client build and screenshots remain unavailable.
+
+Scope: explicit numerical effect quantities in six chain descriptions, excluding node identifiers and textual skill names. Repeated parameters retained, not assumed independent. 17 entries, 11 percentage entries, 1 within 0.005 percentage points of 100/phi. The threshold is a descriptive rounding check, not preregistered inference. Fixed damage 61803 matches round(100000/phi), HP floor 61.80 matches round(100/phi,2). Both belong to S1 and count as one candidate motif. Scaling damage by 100000 was chosen post hoc.
+
+Illustrative multiplicity sensitivity only: under an artificial independent uniform two-decimal percentage grid 0.00–100.00, one specified rounded target has probability 1/10001. For 10 independent draws the probability of at least one hit is 0.0009994502199286437; for 100 draws 0.009949671258792203. This is NOT a p-value for Chisa: actual values cluster at conventional increments, effects are dependent, and the target was selected after inspection. No valid game-wide null or designer-intent inference is available.
+
+Conclusion: close the bounded descriptive chain audit for chapter 8. Full skill-level inventory and client verification remain open, as does any confirmatory statistical test. Do not describe E06 as a completed full-character statistical audit. No physical golden-ratio law established.
