@@ -93,3 +93,11 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - Scripts, raw data, summaries, paired confidence intervals and SHA-256 manifest are packaged in the local conversation deliverable chisa-validation-milestone.zip. GitHub currently contains experiment reports, original USIT scope and aggregate/paired summaries; full raw CSVs remain in the local archive and are not yet committed to GitHub.
 - Still open: increase CPBM seed count and test stronger exact/approximate connected-partition baselines; extend E01 to asymmetric FP/FN and missing-node observations; primary-client capture of NHA archive and quest chronology; full-text appraisal of scientific references; E05 periodic-orbit experiments; E06 golden-ratio multiple-comparison audit; E07 gameplay state-transition capture.
 - No claims of physical validation or character calibration. Synthetic, dimensionless models remain explicitly hypothetical.
+
+
+## E01 asymmetric topology stress test (2026-12-21)
+- Added a full factorial p_FN × p_FP experiment: 3 graph families × 30 seeds × 4 false-negative levels × 4 false-positive levels × 4 methods = 5,760 evaluations.
+- Report: docs/e01-asymmetric-topology-validation.md. Raw output and summary tables under results/.
+- Weighted-mincut observed isolation averages 0.9965, but true isolation averages 0.5653 across the full factorial design. True isolation declines strongly as false-negative probability increases. False-positive probability effects are non-monotone because the budget is defined as a fraction of observed total cost; this is explicitly documented as a confound, not interpreted as a dose-response.
+- 95% percentile bootstrap intervals for each p_FN/p_FP cell are in results/e01_asymmetric_mincut_summary.csv (90 matched family/seed units per cell, 20,000 resamples).
+- Next E01 improvement: hold budget fixed independently of observed graph density, then test missing-node observations and uncertainty-aware decision rules.
