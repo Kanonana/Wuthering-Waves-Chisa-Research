@@ -1,0 +1,11 @@
+# E07 — Text-derived hybrid state model and observation protocol
+
+Sources retrieved 2026-12-21: https://wutheringwaves.wiki.gg/wiki/Chisa/Combat ; https://www.prydwen.gg/wuthering-waves/characters/chisa ; https://nod.wiki/en/wuthering-waves/wiki/characters/1508?section=skills . Secondary skill transcriptions, not independent gameplay trials. Client build unknown.
+
+Three macro modes S (scissors), C (chainsaw), B (burnout). Ring resource R in [0,100]; fever F in [0,100] active in C; Jetstream J outside C. S->C requires full R, grounded and enhanced skill cast. C->S via Eradication consuming remaining R; C->B when F reaches zero after inactivity. B->S when R reaches zero or damage, liberation or intro occurs. C fever resets on damage, liberation, intro or Falltone. Liberation and intro grant 40 and 20 Ring respectively; exact ordering during simultaneous transitions is unverified. Exit C resets Jetstream. Do not equate Burnout with lore overclocking. No measured decay rates or durations.
+
+The model is a partial hybrid automaton, not a complete combat engine. Combo substates, cooldown, airborne status, target marks and hit confirmation require additional variables. Unknown event order and timing are deliberately unspecified.
+
+Observation protocol: record client version, chain level, weapon, team, frame rate, target and starting gauges. Capture full HUD and input overlay where possible. Test entry with full/partial Ring, grounded/airborne; normal finish; inactivity exit; fever reset by damage and each listed skill; burnout recovery by depletion and damage/intro/liberation. Repeat each feasible condition five times, preserve raw clips and frame-indexed events. Report interval uncertainty of at least one frame per boundary; distinguish input from confirmed hit. No footage has been analyzed and no timing values are claimed.
+
+Chapter 9 conclusion: skill descriptions support resource-gated mode switching and event-driven resets at the textual level. Empirical transition validation remains pending.
