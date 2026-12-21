@@ -27,6 +27,7 @@ python experiments/e03_v02.py
 See:
 - `docs/chisa-canon-evidence-register-v1.0.md`
 - `docs/research-framework-v1.0.md`
+- `docs/foundational-bibliography-audit-v1.0.md`
 - `docs/chisalab-v0.2-report.md`
 - `PROJECT_STATE.md`
 
