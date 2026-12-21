@@ -145,3 +145,8 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 
 ## E07 text-derived model (2026-12-21)
 - Added docs/e07-hybrid-state-model.md and results/e07_transition_ledger.csv: 3 macro modes, 11 textual transition/reset rules, observation protocol. Secondary skill descriptions retrieved; no actual gameplay footage or timing measurements. Empirical validation remains open. Burnout is not equated with lore overclocking. Chapter 9 textual model ready for provisional integration.
+
+## Chapter 10 and E07 video discovery (2026-12-21)
+- Chapter 10 theoretical draft: docs/chapter10-bond-identifiability.md; analytic binary-channel values computed in JS and archived in results/chapter10_binary_channel_analytic.csv. Conditional irreducibility, data processing, Bayes error and counterexample; no human data or universal psychological claim.
+- Four Bilibili release-day video candidates registered in results/e07_bilibili_candidate_sources.csv. Metadata only retrieved; no decoded frames, no measured timing, E07 empirical validation pending.
+- Next: E04 closure and independent numerical reproduction, source verification and original 12-chapter manuscript integration.
