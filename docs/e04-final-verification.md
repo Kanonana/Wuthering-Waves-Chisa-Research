@@ -1,0 +1,7 @@
+# E04 withdrawal verification and safety certificate
+
+Independent local DOP853 rerun of the 49 previously recorded RK45 parameter combinations: u=0,.25,.5,.75,.9,1,2; T=0,.5,1,1.5,2,4,8; initial (4,.9), c=5 for T then c=0 for 200 time units; rtol=1e-11, atol=1e-13. All 49 endpoint classifications r<1.2 agree. Maximum absolute endpoint coordinate difference 3.5304070777897323e-10; maximum final vector-field norm 3.8153055577386863e-10. First successful sampled T: 1,1,1,1.5,2,none,none respectively. Local raw CSV exists; repository contains this summary, not raw rows.
+
+Analytic safety certificate: for r'=u-(.5+c)r-.3r^3+5rd, d'=[r-1]_+^2(1-d)-d, the rectangle 0<=r<=1, 0<=d<=D<=1 is positively invariant under 0<=u<=U and c>=max(0,U-.8+5D). At r=1 the vector field is inward or tangent; at r=0 r'=u>=0; at d=0 d'=0 within the rectangle; at d=D d'=-D<=0. This is a sufficient certificate, not necessary or a recovery guarantee from outside the rectangle. For D=0 the uncontrolled rectangle is invariant when U<=.8. This separates prevention, recovery, and withdrawal. All parameters synthetic. No game calibration.
+
+Chapter 6 may use the conditional certificate and verified withdrawal results. Remaining gates: historical experiment provenance and E07 decoded footage, primary sources, manuscript integration.
