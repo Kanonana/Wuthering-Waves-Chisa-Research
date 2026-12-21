@@ -166,3 +166,6 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 
 ## Revised E07 formal verification
 - User approved replacing video-dependent experiment. Actual JS finite-state enumeration at grid steps 5,10,20; source, CSV and report committed. All checks concern encoded abstraction only. Video observation optional future work, no longer manuscript gate. Proceed to original 12-chapter manuscript; primary source verification remains pending.
+
+## Manuscript v0.3 local milestone
+- Local Markdown/PDF drafts v0.1 (7 pages), v0.2 (12 pages), v0.3 (15 pages); v0.3 retains original 12 chapters, 16 numbered equations and four existing figures. Seven new subsections on decision risk, safe action interface, fold conditions, transient bounds, map perturbation and relational identifiability. No new E01–E07 runs. Fixed subsection numbering and PDF missing-glyph warnings. Manuscript files not yet committed; official source and bibliography verification, historical provenance and full visual proofread remain pending.
