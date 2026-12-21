@@ -203,3 +203,8 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - E09: official supplementary profile supplies the character detail that cats are unusually attracted to Chisa; causal mechanism remains hypothetical.
 - E10: proposed playful, non-clinical CWMI/relationship-compatibility discussion; no canonical affection score or validated predictor.
 - Next integrated milestone: publish missing raw/reproduction bundles with provenance and SHA-256 manifests where possible, then draft Parts I–IV under the evidence gates. No results are promoted solely from historical summaries.
+
+## Integrated draft and local evidence recovery (2026-12-21)
+- Located 26 local source/data files and packaged them with SHA-256 manifest. Recomputed E01 pooled mincut true/observed separation: symmetric .571667/.996667, asymmetric .565278/.996528; E02 960 rows. This was file inspection, not a fresh simulation.
+- Assembled a local seven-part Markdown working draft from v0.7, preserving figures and adding initial character appeal, E08 reset/decay recurrence, E09 uncalibrated hypotheses, and E10 illustrative compatibility/decision models. No empirical claims for new studies.
+- Local archives are delivered in chat, not uploaded to GitHub. Historical source equivalence, official-source verification, new-study literature and final PDF remain pending. E04/E05 local CSV existence verified, not independently rerun this turn.
