@@ -13,6 +13,7 @@ This independent evidence-led theoretical and computational project follows the 
 - E02 CPBM expanded to 192 paired scenarios and 960 method evaluations across four domain families, three grid resolutions and four seeds. See [confirmatory report](docs/e02-v0.3-confirmatory-expansion.md).
 - E05 v0.1 established a reproducible Poincare-map / Floquet-multiplier pipeline and local stroboscopic stabilization at two dimensionless test points. See [E05 pilot report](docs/e05-v0.1-periodic-orbit-pilot.md).
 - E05 v0.2 identified a numerically validated period-4 candidate and two coexisting attracting period-4 cycles in a dimensionless forced-oscillator model. See [E05 period-4 scan](docs/e05-v0.2-period4-scan.md).
+- E05 v0.3 sampled 441 initial conditions and mapped two finite-grid attraction regions for the coexisting period-4 cycles. See [E05 basin sampling](docs/e05-v0.3-basin-sampling.md).
 - Paired bootstrap summaries and confidence intervals are archived under `results/`.
 - Synthetic simulations remain dimensionless and uncalibrated; no result is a measurement of Chisa or a claim about real physics.
 
@@ -32,6 +33,7 @@ python experiments/e02_v02.py
 python experiments/e03_v02.py
 python experiments/e05_periodic_orbits.py
 python experiments/e05_period4_scan.py
+python experiments/e05_basin_map.py
 python experiments/e01_topology_observation.py
 python experiments/e02_v03_confirmatory.py
 ```
