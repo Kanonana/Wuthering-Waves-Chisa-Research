@@ -111,3 +111,12 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - Report: docs/e05-v0.1-periodic-orbit-pilot.md; data: results/e05_v01_feedback.csv and results/e05_v01_convergence.csv.
 - Interpretation strictly limited to a local stabilization demonstration around two already-stable period-1 orbits. No period-doubling, chaos, or Chisa-specific dynamics have been established.
 - Next E05: broader parameter continuation, validated period-2/higher-period detection, basin analysis, bounded feedback and robustness to model/measurement error.
+
+
+## E05 v0.2 period-4 parameter scan (2026-12-21)
+- Added experiments/e05_period4_scan.py and docs/e05-v0.2-period4-scan.md.
+- Coarse scan: 49 (A, omega) pairs at mu=1.2; 11 classified period-1, one candidate period-4, 37 unresolved under the recurrence threshold. Unresolved cases are not labeled chaotic.
+- Candidate (A=1.0, omega=0.5) rechecked after 600 transients at 100/200/400 RK4 steps per forcing period. Four-period recurrence remains at numerical precision; one-period displacement is about 1.36, supporting period-4 rather than period-1.
+- Seven initial conditions converged to two distinct attracting period-4 cycles at this parameter point. Four-period return-map Floquet radii are approximately 0.19636 for both cycles. This is model-specific multistability, not a Chisa-specific result.
+- Scan summary and orbit-phase data committed under results/e05_v02_*.csv. The scan's unresolved cases retain their minimum recurrence residuals for audit.
+- Next: finer parameter continuation around the candidate, repeat scan at multiple resolutions and initial conditions, estimate basin fractions, and test bounded feedback / robustness.
