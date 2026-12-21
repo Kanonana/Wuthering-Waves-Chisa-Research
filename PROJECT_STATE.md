@@ -225,3 +225,6 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 ## Integrated copyediting milestone (2026-12-21)
 - Reopened actual edition Markdown. Added E08 steady-state retention sensitivity and E10 expected value of perfect preference information (0.03 illustrative utility units under uniform weight on [0.3,0.7]). No empirical claims.
 - Corrected heading hierarchy and paragraph boundaries, removed forced part breaks, pinned figures, and built 28-page PDF with Noto Serif CJK SC and DejaVu Serif; build log has zero missing-character warnings. Rendered page thumbnails and packaged Markdown, figures, theme and build script; ZIP integrity passed. Local deliverables only. Official artwork, primary-source audit and final visual QA remain open.
+
+## Primary-source recheck (2026-12-21)
+- Directly reopened publisher-authored PlayStation Blog version 2.8 article and About Chisa Notion text. Confirmed publisher attribution and character/Honami descriptions; supplementary page describes no cat ownership and spontaneous cat approaches, but publisher identity remains unverified. Updated local manuscript E09 and source audit appendix; rebuilt 28-page PDF. Official artwork not embedded because redistribution permission remains unresolved. No new empirical experiments.
