@@ -14,6 +14,7 @@ This independent evidence-led theoretical and computational project follows the 
 - E05 v0.1 established a reproducible Poincare-map / Floquet-multiplier pipeline and local stroboscopic stabilization at two dimensionless test points. See [E05 pilot report](docs/e05-v0.1-periodic-orbit-pilot.md).
 - E05 v0.2 identified a numerically validated period-4 candidate and two coexisting attracting period-4 cycles in a dimensionless forced-oscillator model. See [E05 period-4 scan](docs/e05-v0.2-period4-scan.md).
 - E05 v0.3 sampled 441 initial conditions and mapped two finite-grid attraction regions for the coexisting period-4 cycles. See [E05 basin sampling](docs/e05-v0.3-basin-sampling.md).
+- E06 v0.1 initiated the Chapter 8 golden-ratio audit with a provenance ledger and a deliberately descriptive-only comparison of an official-guide S1 parameter lead. See [E06 audit](docs/e06-v0.1-golden-ratio-audit.md).
 - Paired bootstrap summaries and confidence intervals are archived under `results/`.
 - Synthetic simulations remain dimensionless and uncalibrated; no result is a measurement of Chisa or a claim about real physics.
 
@@ -34,6 +35,7 @@ python experiments/e03_v02.py
 python experiments/e05_periodic_orbits.py
 python experiments/e05_period4_scan.py
 python experiments/e05_basin_map.py
+python experiments/e06_golden_ratio_audit.py
 python experiments/e01_topology_observation.py
 python experiments/e02_v03_confirmatory.py
 ```
