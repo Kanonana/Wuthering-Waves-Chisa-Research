@@ -188,3 +188,18 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - The wardrobe/collaboration-clothing concept is not a standalone study.
 - Length estimate 59–93 pages including appendices is a planning range, not a quota.
 - Current work milestone: establish this architecture before continuing the full source audit and manuscript consolidation. Existing manuscript v0.7 is a local milestone and not yet a repository-archived final deliverable.
+
+
+## Integrated manuscript evidence/readiness audit v2.0 (2026-12-21)
+- Added `docs/manuscript-readiness-evidence-matrix-v2.0.md`, auditing E01–E10 and mapping their evidence status into the seven-part manuscript.
+- E01: synthetic topology-observation studies (2,400 symmetric-error and 5,760 asymmetric-error evaluations) support a bounded conclusion about observed-vs-true disconnection under planted two-community benchmarks; raw row-level data are not in the repository; asymmetric observed-cost budget is confounded.
+- E02: use the v0.3 confirmatory report only for bounded trade-off claims. Its paired interval does not establish lambda=0 CV superiority; raw confirmatory CSV remains local; four seeds/eight sweeps do not establish convergence. E02 v0.2 inferential claims remain excluded pending correction/reproduction.
+- E03: retain as exploratory synthetic nonlinear model; no rigorous hysteresis/bifurcation or Chisa calibration.
+- E04: conditional analytic positive-invariance certificate plus 49-case DOP853 endpoint rerun; suitable for bounded Part IV treatment under explicit assumptions.
+- E05: only corrected local period-four orbit/stability result is retained. Historical feedback gains, old Floquet values and 188/253 basin proportions are excluded due to phase-coordinate/implementation issues. Corrected raw CSV remains local.
+- E06: bounded descriptive chain-number audit only; no p-value, confirmatory golden-ratio discovery or developer-intent claim.
+- E07: finite-state verification of a partial text-derived abstraction only; not observed gameplay or a complete combat engine.
+- E08: planned conditional hygiene/odour scenario study strictly within Honami; no canon claim that Chisa did not bathe or that body/clothing state resets in a specific way.
+- E09: official supplementary profile supplies the character detail that cats are unusually attracted to Chisa; causal mechanism remains hypothetical.
+- E10: proposed playful, non-clinical CWMI/relationship-compatibility discussion; no canonical affection score or validated predictor.
+- Next integrated milestone: publish missing raw/reproduction bundles with provenance and SHA-256 manifests where possible, then draft Parts I–IV under the evidence gates. No results are promoted solely from historical summaries.
