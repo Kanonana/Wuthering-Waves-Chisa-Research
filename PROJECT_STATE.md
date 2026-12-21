@@ -142,3 +142,6 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 - Official guide indexed text directly retrieved for S1; secondary mirrors corroborate. Full six-chain inventory: 17 explicit effect quantities, 11 percentages, one rounded reciprocal-phi match. S1 fixed damage and HP floor are one dependent motif.
 - See docs/e06-chain-audit-conclusion.md and results/e06_chain_inventory.csv. Arithmetic and illustrative multiplicity sensitivity computed in JS; no inferential p-value. Full skill-level inventory, version-tagged client capture and confirmatory null model remain open. Bounded descriptive chapter-8 audit closed; proceed to E07 without claiming full statistical validation.
 - Prior numerical experiment outputs, including E05, require independent execution and provenance checks before manuscript acceptance; repository presence alone does not verify execution.
+
+## E07 text-derived model (2026-12-21)
+- Added docs/e07-hybrid-state-model.md and results/e07_transition_ledger.csv: 3 macro modes, 11 textual transition/reset rules, observation protocol. Secondary skill descriptions retrieved; no actual gameplay footage or timing measurements. Empirical validation remains open. Burnout is not equated with lore overclocking. Chapter 9 textual model ready for provisional integration.
