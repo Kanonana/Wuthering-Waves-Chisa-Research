@@ -1,0 +1,12 @@
+id,from,to,guard,event,evidence
+T01,S,C,R=100 and grounded,enhanced_skill,text
+T02,C,S,eradication_cast,consume_remaining_ring,text
+T03,C,B,F=0,inactivity_decay,text
+T04,B,S,R=0,burnout_decay,text
+T05,B,S,damage_confirmed,damage,text
+T06,B,S,liberation_cast,liberation,text
+T07,B,S,intro_cast,intro,text
+T08,C,C,damage_confirmed,reset_fever,text
+T09,C,C,liberation_cast,reset_fever,text
+T10,C,C,intro_cast,reset_fever,text
+T11,C,C,falltone_cast,reset_fever,text
