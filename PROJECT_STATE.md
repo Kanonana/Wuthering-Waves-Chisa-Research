@@ -234,3 +234,8 @@ No paid API calls or human-subject experiments. No changes to GPT-DragonGirl-Res
 
 ## A4 and original cover candidate
 - Verified local 28-page A4 body, added original black/red/white graph-themed cover (no third-party artwork), producing 29-page PDF. Inspected cover rendering and verified extracted text of all 28 body pages unchanged. Local ZIP of 22 entries passed integrity test; includes cover PDF, body, combined PDF, Markdown and evidence. Full-resolution body visual QA, cover generation script, official artwork permissions and remote binary archive remain pending. No new experiments.
+
+
+## Public manuscript publication (2026-12-26)
+- User authorized publication after removing experiment identifiers from the table of contents and corresponding headings. Final manuscript: 34 A4 pages, seven parts, 19 chapters, 11 figures; title and date retained. Only three chapter heading suffixes (E08, E09, E10) were removed; body experiment indices and evidence retained. PDF bookmarks checked; visual comparison found changes only on physical pages 3, 22, 24 and 26. Cover embedded font subset without visual or text change. No new experiments or scientific claims.
+- Publication files: `publication/Chisa-publication.pdf`, `publication/Chisa-source-audit.md`, `publication/Chisa-research-publication-source.zip`. Archive contains 55 files and passed ZIP integrity test; SHA-256 manifest, source, figures, evidence, build and audit scripts included. PDF SHA-256: 2e3d2898f52a4a56f9894cb9d89edd6c90774aadd484fd455fd9289638558256. Historical repository records and prior results retained; superseded E05 claims excluded from current manuscript. README now points to the publication.

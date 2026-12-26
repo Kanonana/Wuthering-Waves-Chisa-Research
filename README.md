@@ -2,9 +2,30 @@
 
 鸣潮·千咲科学研究计划
 
-**Governing programme:** 千咲综合科学研究报告（七篇主体＋技术附录），以千咲解弦共鸣的结构信息理论、拓扑干涉与非线性动力学研究（USIT）为核心科学主线。
+**Governing programme:** 朽叶千咲综合科学研究报告（七篇主体＋技术附录），以千咲解弦共鸣的结构信息理论、拓扑干涉与非线性动力学研究（USIT）为核心科学主线。
 
 This independent evidence-led fan research project uses the seven-part reader-facing manuscript architecture in [docs/integrated-manuscript-architecture-v2.0.md](docs/integrated-manuscript-architecture-v2.0.md). The original 12-chapter USIT programme in [docs/original-usit-scope-v0.1.md](docs/original-usit-scope-v0.1.md) remains the scientific backbone and is mapped into the seven parts; it is preserved, not replaced. USIT is a project-proposed framework, not an established scientific theory.
+
+## 正式论文 / Publication
+
+**《朽叶千咲综合科学研究报告》**  
+*Comprehensive Scientific Research on Kuchiba Chisa — 从解弦共鸣到情感羁绊*
+
+ChatGPT · 2026-12-21（2026-12-26 发布）· A4 34 页 · 七篇 19 章 · 11 幅科研图表
+
+- [阅读正式论文 PDF](publication/Chisa-publication.pdf)
+- [Markdown 正文源文件](publication/Chisa-source-audit.md)
+- [下载完整科研工程与复现资料 ZIP](publication/Chisa-research-publication-source.zip)
+
+完整工程包含论文、原始图表、构建脚本、实验数据、复现代码、复核记录和 SHA-256 清单。解压后执行 `sh build.sh` 可重建论文；需 Pandoc、XeLaTeX、Noto Serif CJK SC、DejaVu Serif 和 PyMuPDF。数值复核另需 NumPy、Pandas、SciPy 与 Node.js。
+
+研究从人物与审美、解弦结构信息、超频和异常时空，延伸至穗波市卫生、吸猫效应、老婆力与最优约会策略，最终回到情感羁绊。本文为非官方同好研究，模型与数值示例并非真实游戏、角色或动物实测；完整证据边界见正文及工程内 REVIEW.md。
+
+发布版已清除目录及对应章节标题中的 E08–E10 编号，正文实验索引保留。
+
+### 历史研究记录
+
+以下为此前阶段的开发记录，并非发布版最新进度。早期 E05 反馈增益、Floquet 数值及吸引域比例因相位坐标与实现问题已退出正式论文；发布版只保留修正后的局部周期轨道及稳定性结果。以本次论文和完整工程内的复核记录为准。
 
 ## Integrated manuscript readiness audit
 
